@@ -20,7 +20,7 @@ import (
 	"os"
 	"sort"
 
-	ledgercore "github.com/digital-michael/ledger-core"
+	ledgercore "github.com/digital-michael/ledger-core/ledgercore"
 )
 
 func main() {

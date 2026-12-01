@@ -38,7 +38,7 @@ cd "$HERE" || exit 1
 LEDGERCORE_SMOKE_SOURCE="$SCRATCH/ledger.db" \
 LEDGERCORE_SMOKE_ALL="${SMOKE_ALL:-}" \
 LEDGERCORE_TEST_PG='postgres://ledger:ledgertest@127.0.0.1:54329/ledger_test?sslmode=disable' \
-	go test -count=1 -run 'TestSmoke_' -v .
+	go test -count=1 -run 'TestSmoke_' -v ./ledgercore
 status=$?
 
 if [ "$status" -eq 0 ]; then

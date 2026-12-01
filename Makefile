@@ -71,4 +71,4 @@ pg-down: ## remove the throwaway PostgreSQL
 
 .PHONY: test-pg
 test-pg: pg-up ## the whole suite against PostgreSQL, then remove the server; the exit status is the tests'
-	LEDGERCORE_TEST_PG='$(PG_DSN)' go test -count=1 .; status=$$?; $(MAKE) --no-print-directory pg-down; exit $$status
+	LEDGERCORE_TEST_PG='$(PG_DSN)' go test -count=1 ./ledgercore; status=$$?; $(MAKE) --no-print-directory pg-down; exit $$status

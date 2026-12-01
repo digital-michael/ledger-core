@@ -45,6 +45,8 @@ here.
 
 ## Layout
 
+The repository root holds only this README, the Makefile, `.gitignore` and the module files. The package is in `ledgercore/` (the file names below are relative to it), the programs are in `cmd/`, and `make build` puts them in `build/`.
+
 | Path | What |
 |---|---|
 | `store.go` | `Open`, `Options`, the `Store` contract, and the migrations that run on open |
@@ -92,7 +94,7 @@ cross-process locking is what is under test.
 ## Using it
 
 ```go
-import ledgercore "github.com/digital-michael/ledger-core"
+import ledgercore "github.com/digital-michael/ledger-core/ledgercore"
 
 store, err := ledgercore.Open(ledgercore.Options{
     // Path: "" means DefaultPath(): LEDGER_DB_PATH, else ~/.local/share/photon-datum/ledger/ledger.db

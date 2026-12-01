@@ -18,7 +18,7 @@ import (
 	"fmt"
 	"os"
 
-	ledgercore "github.com/digital-michael/ledger-core"
+	ledgercore "github.com/digital-michael/ledger-core/ledgercore"
 )
 
 func main() {

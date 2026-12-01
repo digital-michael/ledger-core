@@ -31,7 +31,7 @@ import (
 	"os"
 	"strings"
 
-	ledgercore "github.com/digital-michael/ledger-core"
+	ledgercore "github.com/digital-michael/ledger-core/ledgercore"
 )
 
 type listFlag []string
